@@ -148,7 +148,7 @@ CIFTItoFC=function(path="./",wb_path="/home/junhong.yu/workbench/bin_rh_linux64"
       
     } else if (concat_subj==F)
     {
-      if(missing(round.dat)){saveRDS(list(list(basename(sublist),psych::fisherz(all_FC)),file=filename))}
+      if(missing(round.dat)){saveRDS(list(basename(sublist),psych::fisherz(all_FC)),file=filename)}
       else {saveRDS(list(basename(sublist),round(psych::fisherz(all_FC),round.dat)),file=filename)}
     }
   } else if(timeseries==T)
@@ -159,7 +159,6 @@ CIFTItoFC=function(path="./",wb_path="/home/junhong.yu/workbench/bin_rh_linux64"
       else {saveRDS(list(sublist,round(all_TS,round.dat)),file=filename)}
     } else if (concat_subj==F)
     {
-      
       if(missing(round.dat)){saveRDS(list(basename(sublist),all_TS),file=filename)}
       else {saveRDS(list(basename(sublist),round(all_TS,round.dat)),file=filename)}
     }
