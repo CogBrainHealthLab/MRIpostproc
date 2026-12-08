@@ -155,12 +155,10 @@ CIFTItoFC=function(path="./",wb_path="/home/junhong.yu/workbench/bin_rh_linux64"
   {
     if(concat_subj==T)
     {
-      if(missing(round.dat)){saveRDS(list(sublist,all_TS),file=filename)}
-      else {saveRDS(list(sublist,round(all_TS,round.dat)),file=filename)}
+   saveRDS(list(sublist,all_TS),file=filename)
     } else if (concat_subj==F)
     {
-      if(missing(round.dat)){saveRDS(list(basename(sublist),all_TS),file=filename)}
-      else {saveRDS(list(basename(sublist),round(all_TS,round.dat)),file=filename)}
+     saveRDS(list(basename(sublist),all_TS),file=filename)
     }
   }
 }
